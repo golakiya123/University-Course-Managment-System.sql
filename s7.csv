@@ -1,0 +1,13 @@
+StudentID,FirstName,LastName,Email,BirthDate,EnrollmentDate
+1,Aarav,Patel,aarav@gmail.com,2002-03-14,2023-06-12
+2,Diya,Shah,diya@gmail.com,2003-07-21,2023-07-10
+3,Krish,Mehta,krish@gmail.com,2002-11-05,2024-01-15
+4,Anaya,Desai,anaya@gmail.com,2003-02-18,2024-02-01
+5,Reyansh,Joshi,reyansh@gmail.com,2002-09-09,2023-08-20
+6,Myra,Trivedi,myra@gmail.com,2003-04-25,2024-03-11
+7,Vivaan,Rao,vivaan@gmail.com,2002-12-30,2023-09-05
+8,Aadhya,Iyer,aadhya@gmail.com,2003-06-16,2024-04-08
+9,Ishaan,Kapoor,ishaan@gmail.com,2002-01-27,2023-10-18
+10,Saanvi,Nair,saanvi@gmail.com,2003-08-13,2024-05-06
+11,Arjun,Reddy,arjun@gmail.com,2002-05-19,2023-11-22
+12,Kiara,Malhotra,kiara@gmail.com,2003-10-02,2024-06-17
